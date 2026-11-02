@@ -19,3 +19,7 @@ TYPESAFE_MODEL=jev-1.14.0
 
 ANTHROPIC_API_KEY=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  
 
+
+------------------
+kakao.nativeAppKey=5c3639798049f68f092f67d0478c977d
+
